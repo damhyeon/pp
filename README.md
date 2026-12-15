@@ -8,7 +8,9 @@
 ## 로컬 실행
 
 ```bash
-python -m http.server 4321 --directory portfolio
+python -m http.server 4321
 ```
 
 http://localhost:4321 접속
+
+배포: https://damhyeon.github.io/pp/
